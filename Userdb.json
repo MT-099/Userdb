@@ -4,7 +4,7 @@
         "username": "388031",
         "password": "388031",
         "expirydate": "29-10-2026",
-        "Allowoffline": true
+        "Allowoffline": false
     },
     {
         "device_id": "777cb8622c3f5b53",
