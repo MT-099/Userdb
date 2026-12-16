@@ -28,10 +28,10 @@
         "Allowoffline": true
     },
     {
-        "device_id": "8cdaa749d8b5f12f",
-        "username": "123456",
-        "password": "123456",
+        "device_id": "92decb78669c1c82",
+        "username": "500508",
+        "password": "500508",
         "expirydate": "15-09-2029",
-        "Allowoffline": true
+        "Allowoffline": false
     }
 ]
