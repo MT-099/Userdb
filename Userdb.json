@@ -40,6 +40,13 @@
         "password": "083723",
         "expirydate": "16-01-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "device123",
+        "username": "123456",
+        "password": "123456",
+        "expirydate": "16-01-2027",
+        "Allowoffline": false
     }
 ]
 
